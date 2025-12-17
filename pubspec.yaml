@@ -1,0 +1,38 @@
+name: offline_music_player
+description: Offline Music Player
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Audio playback (STABLE)
+  just_audio: ^0.9.36
+
+  # Query nhạc từ thiết bị
+  on_audio_query: ^2.9.0
+
+  # Permission runtime
+  permission_handler: ^11.1.0
+
+  # Lưu playlist / favorite
+  shared_preferences: ^2.2.2
+
+  # Stream utils
+  rxdart: ^0.27.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
